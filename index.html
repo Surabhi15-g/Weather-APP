@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container" role="main">
+    <h1>🌤️ Weather App</h1>
+
+    <div class="controls">
+      <input id="cityInput" type="text" placeholder="Enter city (e.g., London)" aria-label="City name" />
+      <button id="searchBtn" aria-label="Search weather">Search</button>
+      <button id="geoBtn" aria-label="Use my location">Use my location</button>
+    </div>
+
+    <div id="loader" class="loader" aria-hidden="true"></div>
+
+    <section id="weatherResult" class="weather-result" aria-live="polite"></section>
+
+    <section id="forecast" class="forecast"></section>
+
+    <footer class="foot">
+      <small>Data from OpenWeatherMap · Demo app</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
